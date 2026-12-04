@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T11:22:45.206Z",
+  "last_updated": "2026-12-04T07:20:51.856Z",
   "servers": [
     {
       "name": "Arkenstone",
@@ -9,14 +9,14 @@
     },
     {
       "name": "Brandywine",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Crickhollow",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
@@ -27,14 +27,14 @@
     },
     {
       "name": "Landroval",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Belegaer",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
@@ -45,134 +45,54 @@
     },
     {
       "name": "Gwaihir",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Laurelin",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Sirannon",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Angmar",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Legendary"
     },
     {
       "name": "Mordor",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Legendary"
     },
     {
       "name": "Glamdring",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Sting",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Orcrist",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     }
   ],
   "steam_data": [
-    [
-      1796123303000,
-      605
-    ],
-    [
-      1796126874000,
-      634
-    ],
-    [
-      1796130567000,
-      670
-    ],
-    [
-      1796134257000,
-      750
-    ],
-    [
-      1796137760000,
-      866
-    ],
-    [
-      1796141378000,
-      918
-    ],
-    [
-      1796144998000,
-      976
-    ],
-    [
-      1796148566000,
-      1074
-    ],
-    [
-      1796152123000,
-      1196
-    ],
-    [
-      1796155624000,
-      1169
-    ],
-    [
-      1796159262000,
-      1075
-    ],
-    [
-      1796162800000,
-      904
-    ],
-    [
-      1796166474000,
-      806
-    ],
-    [
-      1796170025000,
-      768
-    ],
-    [
-      1796173614000,
-      714
-    ],
-    [
-      1796177259000,
-      695
-    ],
-    [
-      1796180840000,
-      626
-    ],
-    [
-      1796184379000,
-      548
-    ],
-    [
-      1796188032000,
-      440
-    ],
-    [
-      1796191544000,
-      442
-    ],
     [
       1796195218000,
       418
@@ -284,10 +204,90 @@
     [
       1796292428000,
       577
+    ],
+    [
+      1796296026000,
+      613
+    ],
+    [
+      1796299775000,
+      646
+    ],
+    [
+      1796303379000,
+      705
+    ],
+    [
+      1796307011000,
+      818
+    ],
+    [
+      1796310169000,
+      849
+    ],
+    [
+      1796314189000,
+      928
+    ],
+    [
+      1796317669000,
+      1053
+    ],
+    [
+      1796321259000,
+      1072
+    ],
+    [
+      1796324806000,
+      1193
+    ],
+    [
+      1796328450000,
+      1224
+    ],
+    [
+      1796331991000,
+      1099
+    ],
+    [
+      1796335656000,
+      952
+    ],
+    [
+      1796339189000,
+      771
+    ],
+    [
+      1796342819000,
+      684
+    ],
+    [
+      1796346464000,
+      663
+    ],
+    [
+      1796349983000,
+      653
+    ],
+    [
+      1796353662000,
+      592
+    ],
+    [
+      1796357145000,
+      516
+    ],
+    [
+      1796360768000,
+      450
+    ],
+    [
+      1796364427000,
+      418
     ]
   ],
-  "live_players": 586,
-  "outage_message": "Forum Downtime: Thursday, December 3rd 12:00 PM - 2:00 PM Eastern (-5 GMT)",
-  "outage_link": "https://www.lotro.com/news/lotro-forum-maintenance-120326-en?locale=en_US",
-  "is_down": true
+  "live_players": 467,
+  "outage_message": null,
+  "outage_link": null,
+  "is_down": false
 }
