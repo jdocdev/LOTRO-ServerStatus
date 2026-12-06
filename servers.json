@@ -1,130 +1,98 @@
 {
-  "last_updated": "2026-12-06T02:34:18.166Z",
+  "last_updated": "2026-12-06T10:49:25.121Z",
   "servers": [
     {
       "name": "Arkenstone",
       "status": "Online",
-      "pop": "Baja",
+      "pop": "Media",
       "type": "Standard"
     },
     {
       "name": "Brandywine",
       "status": "Online",
-      "pop": "Baja",
+      "pop": "Media",
       "type": "Standard"
     },
     {
       "name": "Crickhollow",
       "status": "Online",
-      "pop": "Baja",
+      "pop": "Media",
       "type": "Standard"
     },
     {
       "name": "Gladden",
       "status": "Online",
-      "pop": "Baja",
+      "pop": "Media",
       "type": "Standard"
     },
     {
       "name": "Landroval",
       "status": "Online",
-      "pop": "Baja",
+      "pop": "Media",
       "type": "Standard"
     },
     {
       "name": "Belegaer",
       "status": "Online",
-      "pop": "Baja",
+      "pop": "Media",
       "type": "Standard"
     },
     {
       "name": "Evernight",
       "status": "Online",
-      "pop": "Baja",
+      "pop": "Media",
       "type": "Standard"
     },
     {
       "name": "Gwaihir",
       "status": "Online",
-      "pop": "Baja",
+      "pop": "Media",
       "type": "Standard"
     },
     {
       "name": "Laurelin",
       "status": "Online",
-      "pop": "Baja",
+      "pop": "Media",
       "type": "Standard"
     },
     {
       "name": "Sirannon",
       "status": "Online",
-      "pop": "Baja",
+      "pop": "Media",
       "type": "Standard"
     },
     {
       "name": "Angmar",
       "status": "Online",
-      "pop": "Baja",
+      "pop": "Media",
       "type": "Legendary"
     },
     {
       "name": "Mordor",
       "status": "Online",
-      "pop": "Baja",
+      "pop": "Media",
       "type": "Legendary"
     },
     {
       "name": "Glamdring",
       "status": "Online",
-      "pop": "Baja",
+      "pop": "Media",
       "type": "Standard"
     },
     {
       "name": "Sting",
       "status": "Online",
-      "pop": "Baja",
+      "pop": "Media",
       "type": "Standard"
     },
     {
       "name": "Orcrist",
       "status": "Online",
-      "pop": "Baja",
+      "pop": "Media",
       "type": "Standard"
     }
   ],
   "steam_data": [
-    [
-      1796353662000,
-      592
-    ],
-    [
-      1796357145000,
-      516
-    ],
-    [
-      1796360768000,
-      450
-    ],
-    [
-      1796364427000,
-      418
-    ],
-    [
-      1796368018000,
-      465
-    ],
-    [
-      1796371535000,
-      499
-    ],
-    [
-      1796375200000,
-      527
-    ],
-    [
-      1796378805000,
-      595
-    ],
     [
       1796382404000,
       624
@@ -284,9 +252,41 @@
     [
       1796522763000,
       793
+    ],
+    [
+      1796526395000,
+      749
+    ],
+    [
+      1796530086000,
+      664
+    ],
+    [
+      1796533548000,
+      658
+    ],
+    [
+      1796537282000,
+      581
+    ],
+    [
+      1796540797000,
+      605
+    ],
+    [
+      1796544430000,
+      691
+    ],
+    [
+      1796548090000,
+      799
+    ],
+    [
+      1796551600000,
+      871
     ]
   ],
-  "live_players": 793,
+  "live_players": 890,
   "outage_message": null,
   "outage_link": null,
   "is_down": false
