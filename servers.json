@@ -1,134 +1,98 @@
 {
-  "last_updated": "2026-12-08T20:19:10.205Z",
+  "last_updated": "2026-12-09T04:52:17.241Z",
   "servers": [
     {
       "name": "Arkenstone",
       "status": "Online",
-      "pop": "Media",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Brandywine",
-      "status": "Online",
-      "pop": "Media",
+      "status": "Maintenance",
+      "pop": "N/A",
       "type": "Standard"
     },
     {
       "name": "Crickhollow",
-      "status": "Online",
-      "pop": "Media",
+      "status": "Maintenance",
+      "pop": "N/A",
       "type": "Standard"
     },
     {
       "name": "Gladden",
       "status": "Online",
-      "pop": "Media",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Landroval",
-      "status": "Online",
-      "pop": "Media",
+      "status": "Maintenance",
+      "pop": "N/A",
       "type": "Standard"
     },
     {
       "name": "Belegaer",
-      "status": "Online",
-      "pop": "Media",
+      "status": "Maintenance",
+      "pop": "N/A",
       "type": "Standard"
     },
     {
       "name": "Evernight",
       "status": "Online",
-      "pop": "Media",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Gwaihir",
-      "status": "Online",
-      "pop": "Media",
+      "status": "Maintenance",
+      "pop": "N/A",
       "type": "Standard"
     },
     {
       "name": "Laurelin",
-      "status": "Online",
-      "pop": "Media",
+      "status": "Maintenance",
+      "pop": "N/A",
       "type": "Standard"
     },
     {
       "name": "Sirannon",
-      "status": "Online",
-      "pop": "Media",
+      "status": "Maintenance",
+      "pop": "N/A",
       "type": "Standard"
     },
     {
       "name": "Angmar",
-      "status": "Online",
-      "pop": "Media",
+      "status": "Maintenance",
+      "pop": "N/A",
       "type": "Legendary"
     },
     {
       "name": "Mordor",
-      "status": "Online",
-      "pop": "Media",
+      "status": "Maintenance",
+      "pop": "N/A",
       "type": "Legendary"
     },
     {
       "name": "Glamdring",
-      "status": "Online",
-      "pop": "Media",
+      "status": "Maintenance",
+      "pop": "N/A",
       "type": "Standard"
     },
     {
       "name": "Sting",
-      "status": "Online",
-      "pop": "Media",
+      "status": "Maintenance",
+      "pop": "N/A",
       "type": "Standard"
     },
     {
       "name": "Orcrist",
-      "status": "Online",
-      "pop": "Media",
+      "status": "Maintenance",
+      "pop": "N/A",
       "type": "Standard"
     }
   ],
   "steam_data": [
-    [
-      1796587646000,
-      1467
-    ],
-    [
-      1796591260000,
-      1305
-    ],
-    [
-      1796594816000,
-      1121
-    ],
-    [
-      1796598528000,
-      909
-    ],
-    [
-      1796602046000,
-      809
-    ],
-    [
-      1796605641000,
-      780
-    ],
-    [
-      1796609186000,
-      729
-    ],
-    [
-      1796612723000,
-      668
-    ],
-    [
-      1796616395000,
-      589
-    ],
     [
       1796620056000,
       474
@@ -284,10 +248,46 @@
     [
       1796756873000,
       1237
+    ],
+    [
+      1796760482000,
+      1178
+    ],
+    [
+      1796764052000,
+      1029
+    ],
+    [
+      1796767643000,
+      919
+    ],
+    [
+      1796771211000,
+      744
+    ],
+    [
+      1796774860000,
+      691
+    ],
+    [
+      1796778546000,
+      686
+    ],
+    [
+      1796782015000,
+      674
+    ],
+    [
+      1796785636000,
+      595
+    ],
+    [
+      1796789283000,
+      486
     ]
   ],
-  "live_players": 1216,
-  "outage_message": null,
-  "outage_link": null,
-  "is_down": false
+  "live_players": 479,
+  "outage_message": "Downtime Notice: Wednesday, December 9th 9:00 AM - 1:00 PM Eastern (-5 GMT)",
+  "outage_link": "https://www.lotro.com/news/lotro-downtime-120926-en?locale=en_US",
+  "is_down": true
 }
