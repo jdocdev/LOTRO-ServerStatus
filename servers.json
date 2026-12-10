@@ -1,150 +1,98 @@
 {
-  "last_updated": "2026-12-09T18:37:28.944Z",
+  "last_updated": "2026-12-10T07:53:58.535Z",
   "servers": [
     {
       "name": "Arkenstone",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Brandywine",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Crickhollow",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Gladden",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Landroval",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Belegaer",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Evernight",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Gwaihir",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Laurelin",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Sirannon",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Angmar",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Legendary"
     },
     {
       "name": "Mordor",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Legendary"
     },
     {
       "name": "Glamdring",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Sting",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Orcrist",
-      "status": "Maintenance",
-      "pop": "N/A",
+      "status": "Online",
+      "pop": "Baja",
       "type": "Standard"
     }
   ],
   "steam_data": [
-    [
-      1796670506000,
-      1199
-    ],
-    [
-      1796674034000,
-      1187
-    ],
-    [
-      1796677647000,
-      1076
-    ],
-    [
-      1796681227000,
-      905
-    ],
-    [
-      1796684870000,
-      743
-    ],
-    [
-      1796688456000,
-      721
-    ],
-    [
-      1796692036000,
-      725
-    ],
-    [
-      1796695653000,
-      664
-    ],
-    [
-      1796699203000,
-      633
-    ],
-    [
-      1796702866000,
-      542
-    ],
-    [
-      1796706424000,
-      489
-    ],
-    [
-      1796710018000,
-      455
-    ],
-    [
-      1796713692000,
-      431
-    ],
     [
       1796717224000,
       456
@@ -284,10 +232,62 @@
     [
       1796839822000,
       327
+    ],
+    [
+      1796843381000,
+      1067
+    ],
+    [
+      1796846819000,
+      1238
+    ],
+    [
+      1796850379000,
+      1091
+    ],
+    [
+      1796853995000,
+      888
+    ],
+    [
+      1796857573000,
+      731
+    ],
+    [
+      1796861195000,
+      662
+    ],
+    [
+      1796864864000,
+      666
+    ],
+    [
+      1796868451000,
+      593
+    ],
+    [
+      1796872029000,
+      596
+    ],
+    [
+      1796875618000,
+      534
+    ],
+    [
+      1796879236000,
+      473
+    ],
+    [
+      1796882819000,
+      438
+    ],
+    [
+      1796886413000,
+      446
     ]
   ],
-  "live_players": 302,
+  "live_players": 466,
   "outage_message": null,
   "outage_link": null,
-  "is_down": true
+  "is_down": false
 }
