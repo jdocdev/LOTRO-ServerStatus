@@ -1,162 +1,98 @@
 {
-  "last_updated": "2026-12-11T16:02:59.266Z",
+  "last_updated": "2026-12-12T08:09:50.746Z",
   "servers": [
     {
       "name": "Arkenstone",
       "status": "Online",
-      "pop": "Media",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Brandywine",
       "status": "Online",
-      "pop": "Media",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Crickhollow",
       "status": "Online",
-      "pop": "Media",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Gladden",
       "status": "Online",
-      "pop": "Media",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Landroval",
       "status": "Online",
-      "pop": "Media",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Belegaer",
       "status": "Online",
-      "pop": "Media",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Evernight",
       "status": "Online",
-      "pop": "Media",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Gwaihir",
       "status": "Online",
-      "pop": "Media",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Laurelin",
       "status": "Online",
-      "pop": "Media",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Sirannon",
       "status": "Online",
-      "pop": "Media",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Angmar",
       "status": "Online",
-      "pop": "Media",
+      "pop": "Baja",
       "type": "Legendary"
     },
     {
       "name": "Mordor",
       "status": "Online",
-      "pop": "Media",
+      "pop": "Baja",
       "type": "Legendary"
     },
     {
       "name": "Glamdring",
       "status": "Online",
-      "pop": "Media",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Sting",
       "status": "Online",
-      "pop": "Media",
+      "pop": "Baja",
       "type": "Standard"
     },
     {
       "name": "Orcrist",
       "status": "Online",
-      "pop": "Media",
+      "pop": "Baja",
       "type": "Standard"
     }
   ],
   "steam_data": [
-    [
-      1796832584000,
-      216
-    ],
-    [
-      1796836234000,
-      255
-    ],
-    [
-      1796839822000,
-      327
-    ],
-    [
-      1796843381000,
-      1067
-    ],
-    [
-      1796846819000,
-      1238
-    ],
-    [
-      1796850379000,
-      1091
-    ],
-    [
-      1796853995000,
-      888
-    ],
-    [
-      1796857573000,
-      731
-    ],
-    [
-      1796861195000,
-      662
-    ],
-    [
-      1796864864000,
-      666
-    ],
-    [
-      1796868451000,
-      593
-    ],
-    [
-      1796872029000,
-      596
-    ],
-    [
-      1796875618000,
-      534
-    ],
-    [
-      1796879236000,
-      473
-    ],
-    [
-      1796882819000,
-      438
-    ],
-    [
-      1796886413000,
-      446
-    ],
     [
       1796890020000,
       475
@@ -284,10 +220,74 @@
     [
       1797001644000,
       970
+    ],
+    [
+      1797005203000,
+      1018
+    ],
+    [
+      1797008874000,
+      1061
+    ],
+    [
+      1797012431000,
+      1122
+    ],
+    [
+      1797015982000,
+      1189
+    ],
+    [
+      1797019706000,
+      1280
+    ],
+    [
+      1797023250000,
+      1227
+    ],
+    [
+      1797026850000,
+      1072
+    ],
+    [
+      1797030512000,
+      935
+    ],
+    [
+      1797034045000,
+      790
+    ],
+    [
+      1797037667000,
+      751
+    ],
+    [
+      1797041260000,
+      742
+    ],
+    [
+      1797044779000,
+      678
+    ],
+    [
+      1797048459000,
+      673
+    ],
+    [
+      1797052023000,
+      603
+    ],
+    [
+      1797055669000,
+      543
+    ],
+    [
+      1797059148000,
+      543
     ]
   ],
-  "live_players": 1014,
-  "outage_message": "LOTRO Login Unavailable: December 10th",
-  "outage_link": "https://www.lotro.com/news/lotro-downtime-121026-en?locale=en_US",
+  "live_players": 587,
+  "outage_message": null,
+  "outage_link": null,
   "is_down": false
 }
