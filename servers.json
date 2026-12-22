@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T17:22:11.262Z",
+  "last_updated": "2026-12-22T22:15:26.198Z",
   "servers": [
     {
       "name": "Arkenstone",
@@ -93,26 +93,6 @@
     }
   ],
   "steam_data": [
-    [
-      1797786485000,
-      1349
-    ],
-    [
-      1797790053000,
-      1440
-    ],
-    [
-      1797793591000,
-      1474
-    ],
-    [
-      1797797270000,
-      1469
-    ],
-    [
-      1797800953000,
-      1289
-    ],
     [
       1797804477000,
       1124
@@ -284,10 +264,30 @@
     [
       1797955825000,
       981
+    ],
+    [
+      1797959429000,
+      1086
+    ],
+    [
+      1797962939000,
+      1146
+    ],
+    [
+      1797966569000,
+      1239
+    ],
+    [
+      1797970055000,
+      1259
+    ],
+    [
+      1797973658000,
+      1157
     ]
   ],
-  "live_players": 1042,
-  "outage_message": null,
-  "outage_link": null,
+  "live_players": 1054,
+  "outage_message": "Downtime Notice: Wednesday, December 23rd 9:00 AM - 1:00 PM Eastern (-5 GMT)",
+  "outage_link": "https://www.lotro.com/news/lotro-downtime-122326-en?locale=en_US",
   "is_down": false
 }
